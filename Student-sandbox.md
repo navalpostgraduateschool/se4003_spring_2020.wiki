@@ -17,6 +17,7 @@
 - [[Lofthouse]]
 - [[Marks]]
 - [[Mayor]]
+- [[Moore]]
 - [[Pak]]
 - [[Peeples]]
 - [[Ponder]]
