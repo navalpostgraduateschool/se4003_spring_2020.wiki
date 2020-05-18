@@ -1,15 +1,16 @@
-## Video Links for software related task
+# Video Links for software related task
 
-### Alpha
+Here are a collection of video links related to each team's assigned reading for week 8.
 
-### Bravo
+## Alpha
 
-### Charlie
+## Bravo
 
-### Delta
+## Charlie
 
+## Delta
 
-### Echo
+## Echo
 
-### Miscellaneous
-* [Event-driven programming](https://www.youtube.com/watch?v=fpphnWwMrug) (10:52)
+## Miscellaneous
+* ### [Event-driven programming](https://www.youtube.com/watch?v=fpphnWwMrug) (10:52)
