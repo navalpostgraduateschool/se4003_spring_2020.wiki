@@ -17,6 +17,7 @@ Here are a collection of video links related to each team's assigned reading for
 ## Delta
 * ### [Understanding MVVM Design Pattern](https://www.youtube.com/watch?v=cbqMkIG6Qeg) (10:46)
 ## Echo
+* ### [MVC Explained in 4 Minutes](https://www.youtube.com/watch?v=DUg2SWWK18I) (4:12)
 
 ## Miscellaneous
 * ### [Event-driven programming](https://www.youtube.com/watch?v=fpphnWwMrug) (10:52)
