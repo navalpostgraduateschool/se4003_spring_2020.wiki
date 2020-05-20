@@ -3,7 +3,7 @@
 Here are a collection of video links related to each team's assigned reading for week 8.
 
 ## Alpha
-
+* ### [Learn Bootstrap in 5 minutes](https://www.youtube.com/watch?v=yalxT0PEx8c) (5:16)
 ## Bravo
 * ### [MVC Explained in 4 Minutes](https://www.youtube.com/watch?v=DUg2SWWK18I) (4:12)
 
