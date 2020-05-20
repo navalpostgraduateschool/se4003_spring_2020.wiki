@@ -14,7 +14,7 @@ Here are a collection of video links related to each team's assigned reading for
 * ### [Why you should stop using MVC](https://www.youtube.com/watch?v=lKaLH4vCR8Y) (18:30)
 
 ## Delta
-
+* ### [Understanding MVVM Design Pattern](https://www.youtube.com/watch?v=cbqMkIG6Qeg)(10:46)
 ## Echo
 
 ## Miscellaneous
