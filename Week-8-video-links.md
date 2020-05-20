@@ -13,7 +13,7 @@ Here are a collection of video links related to each team's assigned reading for
 * ### [What else is wrong with MVC](https://www.youtube.com/watch?v=fpphnWwMrug) (10:52)
 * ### [#2 Whats Wrong with MVC](https://www.youtube.com/watch?v=TmLdsb0F2Y4) (02:33)
 * ### [Why you should stop using MVC](https://www.youtube.com/watch?v=lKaLH4vCR8Y) (18:30)
-* ### [Is Model View Controller Dead] (https://www.youtube.com/watch?v=Xr47OlDtnWM&t=18s) (5:56)
+* ### [Is Model View Controller Dead](https://www.youtube.com/watch?v=Xr47OlDtnWM&t=18s) (5:56)
 
 ## Delta
 * ### [Understanding MVVM Design Pattern](https://www.youtube.com/watch?v=cbqMkIG6Qeg) (10:46)
