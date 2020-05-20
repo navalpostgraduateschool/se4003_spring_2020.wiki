@@ -10,7 +10,7 @@ Here are a collection of video links related to each team's assigned reading for
 ## Charlie
 * ### [What's wrong with MVC](https://www.youtube.com/watch?v=fpphnWwMrug) (10:52)
 * ### [What else is wrong with MVC](https://www.youtube.com/watch?v=fpphnWwMrug) (10:52)
-
+* ### [#2 Whats Wrong with MVC](https://www.youtube.com/watch?v=TmLdsb0F2Y4) (02:33)
 
 ## Delta
 
