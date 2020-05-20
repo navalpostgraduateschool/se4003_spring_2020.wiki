@@ -6,7 +6,9 @@ Here are a collection of video links related to each team's assigned reading for
 
 ## Bravo
 
+
 ## Charlie
+* ### [What's wrong with MVC](https://www.youtube.com/watch?v=fpphnWwMrug) (10:52)
 
 ## Delta
 
