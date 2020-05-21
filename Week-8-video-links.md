@@ -5,9 +5,9 @@ Here are a collection of video links related to each team's assigned reading for
 ## Alpha
 * ### [Learn Bootstrap in 5 minutes](https://www.youtube.com/watch?v=yalxT0PEx8c) (5:16)
 * ### [Bootstrap Tutorial For Beginners - Responsive Design with Bootstrap 3 - Responsive HTML, CSS](https://www.youtube.com/watch?v=no-Ntkc836w) (13:48)
+* ### [The Absolute Beginners Guide to Bootstrap](https://www.youtube.com/watch?v=WpzT-pTImyo) (7:58)
 ## Bravo
 * ### [MVC Explained in 4 Minutes](https://www.youtube.com/watch?v=DUg2SWWK18I) (4:12)
-
 ## Charlie
 * ### [#2 Whats Wrong with MVC](https://www.youtube.com/watch?v=TmLdsb0F2Y4) (02:33)
 * ### [Why you should stop using MVC](https://www.youtube.com/watch?v=lKaLH4vCR8Y) (18:30)
