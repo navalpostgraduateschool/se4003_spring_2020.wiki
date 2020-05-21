@@ -17,7 +17,7 @@ Here are a collection of video links related to each team's assigned reading for
 ## Delta
 * ### [Understanding MVVM Design Pattern](https://www.youtube.com/watch?v=cbqMkIG6Qeg) (10:46)
 * ### [Introduction to MVVM](https://youtu.be/k77dqVVWgB8) (13:26)
-
+* ### [What is MVVM (Model-View-View Model) Pattern?](https://www.youtube.com/watch?v=fo6rvTP9kkc)(10:07)
 ## Echo
 * ### [MVC Explained in 4 Minutes](https://www.youtube.com/watch?v=DUg2SWWK18I) (4:12)
 * ### [What is MVC? Simple Explanation](https://www.youtube.com/watch?v=pCvZtjoRq1I) (10:39)
