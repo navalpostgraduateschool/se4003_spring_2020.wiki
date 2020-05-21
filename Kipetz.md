@@ -1,1 +1,1 @@
-[What the Hell is MVC?](https://www.youtube.com/watch?v=1IsL6g2ixak) (24:39)
+[What is MVC?](https://www.youtube.com/watch?v=pCvZtjoRq1I) (10:39)
