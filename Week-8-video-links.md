@@ -16,7 +16,6 @@ Here are a collection of video links related to each team's assigned reading for
 * ### [#2 Whats Wrong with MVC](https://www.youtube.com/watch?v=TmLdsb0F2Y4) (02:33)
 * ### [Why you should stop using MVC](https://www.youtube.com/watch?v=lKaLH4vCR8Y) (18:30)
 * ### [Is Model View Controller Dead](https://www.youtube.com/watch?v=Xr47OlDtnWM&t=18s) (5:56)
-* ### [Is Something Wrong with MVC by Ivelin Davididov](https://www.youtube.com/watch?v=JTnVlr5ZtiA) (35:02)
 * ### [What is MVC? Simple Explanation](https://youtu.be/pCvZtjoRq1I) (10:39).
 
 ## Delta
