@@ -13,6 +13,7 @@ Here are a collection of video links related to each team's assigned reading for
 * ### [What is Programming MVC?](https://www.youtube.com/watch?v=1IsL6g2ixak) (24:39)
 * ### [Using MVC to Make Applications](https://www.youtube.com/watch?v=Iwwznm9XSME) (13:20)
 * ### [What is MVC?](https://www.youtube.com/watch?v=pCvZtjoRq1I) (10:39)
+* ### [What is MVC? Simple Explanation for Beginners](https://www.youtube.com/watch?v=TuH_lqeDnUc) (4:53)
 
 ## Charlie
 * ### [#2 Whats Wrong with MVC](https://www.youtube.com/watch?v=TmLdsb0F2Y4) (02:33)
