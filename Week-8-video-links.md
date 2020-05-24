@@ -19,7 +19,8 @@ Here are a collection of video links related to each team's assigned reading for
 * ### [#2 Whats Wrong with MVC](https://www.youtube.com/watch?v=TmLdsb0F2Y4) (02:33)
 * ### [Why you should stop using MVC](https://www.youtube.com/watch?v=lKaLH4vCR8Y) (18:30)
 * ### [Is Model View Controller Dead](https://www.youtube.com/watch?v=Xr47OlDtnWM&t=18s) (5:56)
-* ### [What is MVC? Simple Explanation](https://youtu.be/pCvZtjoRq1I) (10:39).
+* ### [What is MVC? Simple Explanation](https://youtu.be/pCvZtjoRq1I) (10:39)
+* ### [Beginning iOS Design Patterns - MVC N](https://www.youtube.com/watch?v=KxNWvW1lcHo) (14:30)
 
 ## Delta
 * ### [Understanding MVVM Design Pattern](https://www.youtube.com/watch?v=cbqMkIG6Qeg) (10:46)
