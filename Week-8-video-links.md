@@ -33,7 +33,7 @@ Here are a collection of video links related to each team's assigned reading for
 * ### [MVC Explained in 4 Minutes](https://www.youtube.com/watch?v=DUg2SWWK18I) (4:12)
 * ### [What is MVC? Simple Explanation](https://www.youtube.com/watch?v=pCvZtjoRq1I) (10:39)
 * ### [What is Model View Controller AKA MVC](https://www.youtube.com/watch?v=fa8eUcu30Lw) (9:13)
-
+* ### [MVC Explained in 8 Minutes](https://www.youtube.com/watch?v=FCkDEHWDATI) (8:08)
 
 ## Miscellaneous
 * ### [Event-driven programming](https://www.youtube.com/watch?v=fpphnWwMrug) (10:52)
