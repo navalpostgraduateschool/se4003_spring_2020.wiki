@@ -28,7 +28,7 @@ Here are a collection of video links related to each team's assigned reading for
 * ### [What is MVVM (Model-View-View Model) Pattern?](https://www.youtube.com/watch?v=fo6rvTP9kkc)(10:07)
 * ### [What is MVVM](https://www.youtube.com/watch?v=VebJiBchWhw) (2:35)
 * ### [The Model View ViewModel: MVVM Design Pattern](https://www.youtube.com/watch?v=pShNuasbekE) (16:47)
-* ### [MVVM: Getting Started] (https://www.youtube.com/watch?v=ijXjCtCXcN4) (29:11)
+* ### [MVVM: Getting Started](https://www.youtube.com/watch?v=ijXjCtCXcN4) (29:11)
 
 ## Echo
 * ### [MVC Explained in 4 Minutes](https://www.youtube.com/watch?v=DUg2SWWK18I) (4:12)
