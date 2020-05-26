@@ -28,13 +28,14 @@ Here are a collection of video links related to each team's assigned reading for
 * ### [What is MVVM (Model-View-View Model) Pattern?](https://www.youtube.com/watch?v=fo6rvTP9kkc)(10:07)
 * ### [What is MVVM](https://www.youtube.com/watch?v=VebJiBchWhw) (2:35)
 * ### [The Model View ViewModel: MVVM Design Pattern](https://www.youtube.com/watch?v=pShNuasbekE) (16:47)
+* ### [MVVM: Getting Started] (https://www.youtube.com/watch?v=ijXjCtCXcN4) (29:11)
 
 ## Echo
 * ### [MVC Explained in 4 Minutes](https://www.youtube.com/watch?v=DUg2SWWK18I) (4:12)
 * ### [What is MVC? Simple Explanation](https://www.youtube.com/watch?v=pCvZtjoRq1I) (10:39)
 * ### [What is Model View Controller AKA MVC](https://www.youtube.com/watch?v=fa8eUcu30Lw) (9:13)
 * ### [MVC Explained in 8 Minutes](https://www.youtube.com/watch?v=FCkDEHWDATI) (8:08)
-* ### [What is MVC? Simple Explanation for Beginners](https://www.youtube.com/watch?v=TuH_lqeDnUc) (4:53)
+* ### [Introduction to MVVM on Android: MVVM Structure](https://www.youtube.com/watch?v=_T4zjIEkGOM) (10:02)
 
 ## Miscellaneous
 * ### [Event-driven programming](https://www.youtube.com/watch?v=fpphnWwMrug) (10:52)
